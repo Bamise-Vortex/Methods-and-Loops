@@ -1,0 +1,19 @@
+ body {
+     font-family: sans-serif;
+ }
+
+ .player-card {
+     border: 1px solid #ff0000;
+     padding: 10px;
+     margin: 10px;
+     width: 200px;
+     display: inline-block;
+ }
+
+ .highlight {
+     font-weight: bold;
+ }
+
+ body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+ }

@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Football Fan Zone</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="method.css">
+    <style>
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to the Football Fan Zone!</h1>
+
+    <p>Learn about your favorite football players and teams.</p>
+
+    <h2>Player Profiles</h2>
+
+    <script>
+        var player1 = {
+            name: "Lionel Messi",
+            position: "Forward",
+            team: "Inter Miami",
+            goals: 800,
+            assists: 350,
+            displayStats: function () {
+                return "Name: " + this.name + "<br>" +
+                    "Position: " + this.position + "<br>" +
+                    "Team: " + this.team + "<br>" +
+                    "Goals: " + this.goals + "<br>" +
+                    "Assists: " + this.assists;
+            }
+        };
+
+        var player2 = {
+            name: "Cristiano Ronaldo",
+            position: "Forward",
+            team: "Al Nassr",
+            goals: 938,
+            assists: 257,
+            displayStats: function () {
+                return "Name: " + this.name + "<br>" +
+                    "Position: " + this.position + "<br>" +
+                    "Team: " + this.team + "<br>" +
+                    "Goals: " + this.goals + "<br>" +
+                    "Assists: " + this.assists;
+            }
+        };
+
+        document.write("<div class='player-card'>");
+        document.write("<h3 class='highlight'>" + player1.name + "</h3>");
+        document.write(player1.displayStats());
+        document.write("</div>");
+
+        document.write("<div class='player-card'>");
+        document.write("<h3 class='highlight'>" + player2.name + "</h3>");
+        document.write(player2.displayStats());
+        document.write("</div>");
+
+        document.write("<h2>Random Fact</h2>");
+        document.write("<p>Random number between 1 and 10: " + Math.floor(Math.random() * 10) + 1 + "</p>");
+
+        function findBestPlayer() {
+            var bestPlayer = "";
+            var highestGoals = 0;
+            var players = [player1, player2]; //
+            for (var i = 0; i < players.length; i++) {
+                if (players[i].goals > highestGoals) {
+                    highestGoals = players[i].goals;
+                    bestPlayer = players[i].name;
+                }
+            }
+            return "The top goal scorer is: " + bestPlayer;
+        }
+
+        document.write("<h2>Top Goal Scorer</h2>");
+        document.write("<p>" + findBestPlayer() + "</p>");
+
+    </script>
+
+</body>
+
+</html>
